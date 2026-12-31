@@ -1,0 +1,6 @@
+{
+  "name": "Reforma",
+  "description": "Revisor técnico de propuestas de la IA de GitHub: audita seguridad, apariencia y criterio de ingeniería para proyectos que respaldan diplomas, y genera contra-prompts listos para implementar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
