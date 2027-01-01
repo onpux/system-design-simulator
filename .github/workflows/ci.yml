@@ -15,7 +15,7 @@ jobs:
     steps:
       # Recomendación: fijar acciones a SHAs completos verificados en GitHub
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           persist-credentials: false
 
