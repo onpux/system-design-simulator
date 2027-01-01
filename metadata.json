@@ -1,6 +1,6 @@
 {
   "name": "Reforma",
-  "description": "Revisor técnico de propuestas de la IA de GitHub: audita seguridad, apariencia y criterio de ingeniería para proyectos que respaldan diplomas, y genera contra-prompts listos para implementar.",
+  "description": "Simulador web interactivo y determinista de resiliencia en sistemas distribuidos: modela Token Bucket (429), cola acotada, workers, Circuit Breaker, backoff con jitter, idempotencia y Dead Letter Queue.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

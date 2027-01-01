@@ -4,6 +4,7 @@ import { ArchitectureDiagram } from './components/ArchitectureDiagram.tsx';
 import { ArchitectureDocsView } from './components/ArchitectureDocsView.tsx';
 import { ControlsPanel } from './components/ControlsPanel.tsx';
 import { MetricsPanel } from './components/MetricsPanel.tsx';
+import { ProjectOverview } from './components/ProjectOverview.tsx';
 import { TestsInfoView } from './components/TestsInfoView.tsx';
 import { getPreset } from './engine/presets.ts';
 import { ResilienceSimulator } from './engine/simulator.ts';
@@ -194,6 +195,8 @@ export function App() {
                 />
               </div>
             </div>
+
+            <ProjectOverview />
           </div>
         )}
 
